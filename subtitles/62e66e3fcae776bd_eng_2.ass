@@ -1,0 +1,392 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: abcasahi  [http://www.crunchyroll.com/user/abcasahi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: On Top Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.96,0:00:01.50,Default,,0000,0000,0000,,"Ebisu Shrine"
+Dialogue: 0,0:00:01.50,0:00:03.75,Default,,0000,0000,0000,,"Ebisu Shrine"\NHey, over here! Throw it here!
+Dialogue: 0,0:00:03.75,0:00:04.79,Default,,0000,0000,0000,,S-Stop!
+Dialogue: 0,0:00:04.79,0:00:07.34,Default,,0000,0000,0000,,Here it goes!
+Dialogue: 0,0:00:07.34,0:00:09.13,Default,,0000,0000,0000,,Give it back! Please!
+Dialogue: 0,0:00:09.13,0:00:10.42,Default,,0000,0000,0000,,Over here!
+Dialogue: 0,0:00:10.42,0:00:14.89,Default,,0000,0000,0000,,You're so irritating to look at!\NAlways scared of something!
+Dialogue: 0,0:00:14.89,0:00:17.30,Default,,0000,0000,0000,,Come get it if you want it back!
+Dialogue: 0,0:00:27.48,0:00:28.86,Default,,0000,0000,0000,,A dream...
+Dialogue: 0,0:00:30.03,0:00:35.32,Default,,0000,0000,0000,,I'd rather be alone than risk\Ngetting hurt by someone...
+Dialogue: 0,0:00:35.32,0:00:39.99,Default,,0000,0000,0000,,That's how I protected myself...
+Dialogue: 0,0:00:39.99,0:00:42.91,Default,,0000,0000,0000,,...since I was very little.
+Dialogue: 0,0:00:42.91,0:00:45.04,Default,,0000,0000,0000,,{\an8}"Ebisu Shrine" {\an}
+Dialogue: 0,0:02:15.59,0:02:16.13,Default,,0000,0000,0000,,{\an8}"Episode 3: Not Alone" {\an}
+Dialogue: 0,0:02:16.13,0:02:19.51,Default,,0000,0000,0000,,{\an8}"Episode 3: Not Alone"\NThat was such a long time ago...{\an}
+Dialogue: 0,0:02:19.51,0:02:21.93,Default,,0000,0000,0000,,{\an8}...and I'm not in grade school anymore.{\an}
+Dialogue: 0,0:02:29.65,0:02:30.56,Default,,0000,0000,0000,,This way!
+Dialogue: 0,0:02:30.56,0:02:32.36,Default,,0000,0000,0000,,Wait up! Wait!
+Dialogue: 0,0:02:34.86,0:02:37.61,Default,,0000,0000,0000,,Something's wrong!
+Dialogue: 0,0:02:37.61,0:02:40.78,Default,,0000,0000,0000,,Someone...
+Dialogue: 0,0:02:46.79,0:02:50.75,Default,,0000,0000,0000,,Um... are you okay?
+Dialogue: 0,0:02:59.97,0:03:00.93,Default,,0000,0000,0000,,Um...
+Dialogue: 0,0:03:00.93,0:03:02.76,Default,,0000,0000,0000,,Look.
+Dialogue: 0,0:03:02.76,0:03:05.31,Default,,0000,0000,0000,,Look... under the eaves?
+Dialogue: 0,0:03:05.31,0:03:06.47,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:10.73,0:03:15.27,Default,,0000,0000,0000,,That's my cat. She won't come out...
+Dialogue: 0,0:03:15.27,0:03:22.11,Default,,0000,0000,0000,,We're on our way to the vet,\Nbut she really hates the hospital...
+Dialogue: 0,0:03:22.11,0:03:24.99,Default,,0000,0000,0000,,Come on, Sakura, come out!
+Dialogue: 0,0:03:24.99,0:03:26.12,Default,,0000,0000,0000,,I know!
+Dialogue: 0,0:03:26.12,0:03:29.29,Default,,0000,0000,0000,,Can you wait one moment?
+Dialogue: 0,0:03:37.55,0:03:40.51,Default,,0000,0000,0000,,You must be scared. I understand.
+Dialogue: 0,0:03:40.51,0:03:44.01,Default,,0000,0000,0000,,But it's okay. You can come out.
+Dialogue: 0,0:03:45.93,0:03:47.81,Default,,0000,0000,0000,,Gotcha!
+Dialogue: 0,0:03:50.77,0:03:53.85,Default,,0000,0000,0000,,Thank you so much! You saved me.
+Dialogue: 0,0:03:53.85,0:03:55.19,Default,,0000,0000,0000,,Please, it's nothing...
+Dialogue: 0,0:03:55.19,0:03:58.94,Default,,0000,0000,0000,,Are you some sort of cat master?
+Dialogue: 0,0:03:58.94,0:04:00.90,Default,,0000,0000,0000,,Huh...? Cat master...?
+Dialogue: 0,0:04:00.90,0:04:07.58,Default,,0000,0000,0000,,She's so shy and usually never lets\Nanyone other than me touch her.
+Dialogue: 0,0:04:07.58,0:04:10.08,Default,,0000,0000,0000,,Not even my little sister.
+Dialogue: 0,0:04:10.08,0:04:11.46,Default,,0000,0000,0000,,Really?
+Dialogue: 0,0:04:11.46,0:04:16.29,Default,,0000,0000,0000,,Earlier she ran under there because\Nshe got startled by the kids' voices.
+Dialogue: 0,0:04:16.29,0:04:19.96,Default,,0000,0000,0000,,Oh... those kids.
+Dialogue: 0,0:04:19.96,0:04:24.14,Default,,0000,0000,0000,,Shy... Is that what we have in common?
+Dialogue: 0,0:04:24.14,0:04:24.97,Default,,0000,0000,0000,,Hmm?
+Dialogue: 0,0:04:24.97,0:04:27.18,Default,,0000,0000,0000,,Oh, it's nothing...
+Dialogue: 0,0:04:27.18,0:04:28.43,Default,,0000,0000,0000,,But...
+Dialogue: 0,0:04:28.43,0:04:29.77,Default,,0000,0000,0000,,But?
+Dialogue: 0,0:04:29.77,0:04:36.94,Default,,0000,0000,0000,,I, um... I do understand how it could be scary\Nto approach someone you don't know.
+Dialogue: 0,0:04:38.19,0:04:39.90,Default,,0000,0000,0000,,What about me?
+Dialogue: 0,0:04:39.90,0:04:41.49,Default,,0000,0000,0000,,Do I scare you, too?
+Dialogue: 0,0:04:41.49,0:04:45.91,Default,,0000,0000,0000,,N-Not at all! You actually make me feel safe...
+Dialogue: 0,0:04:45.91,0:04:51.04,Default,,0000,0000,0000,,Good! You do have some\Nthings in common with Sakura.
+Dialogue: 0,0:04:51.04,0:04:53.37,Default,,0000,0000,0000,,Do you think so...?
+Dialogue: 0,0:04:53.37,0:04:56.00,Default,,0000,0000,0000,,I don't know if we're that similar, but...
+Dialogue: 0,0:04:56.00,0:05:00.55,Default,,0000,0000,0000,,Cats are warm... She makes me feel happy.
+Dialogue: 0,0:05:00.55,0:05:04.38,Default,,0000,0000,0000,,Oh, we have to get to the hospital now.
+Dialogue: 0,0:05:04.38,0:05:06.39,Default,,0000,0000,0000,,Oh, me, too...
+Dialogue: 0,0:05:06.39,0:05:08.39,Default,,0000,0000,0000,,Are you going somewhere today?
+Dialogue: 0,0:05:08.39,0:05:11.27,Default,,0000,0000,0000,,Yes, I'm scheduled to meet some friends.
+Dialogue: 0,0:05:11.27,0:05:13.43,Default,,0000,0000,0000,,Oh, sorry I kept you.
+Dialogue: 0,0:05:13.43,0:05:19.02,Default,,0000,0000,0000,,No, it was great to talk to you.\NThank you for the tea!
+Dialogue: 0,0:05:19.02,0:05:21.73,Default,,0000,0000,0000,,Thanks again!
+Dialogue: 0,0:05:26.24,0:05:30.08,Default,,0000,0000,0000,,Oh, there she is! Hey, Miki-{\i1}chan{\i0}!
+Dialogue: 0,0:05:31.29,0:05:32.70,Default,,0000,0000,0000,,Did something happen, Miki?
+Dialogue: 0,0:05:32.70,0:05:35.33,Default,,0000,0000,0000,,Sorry to make you wait...
+Dialogue: 0,0:05:35.33,0:05:37.58,Default,,0000,0000,0000,,Is everything okay?
+Dialogue: 0,0:05:37.58,0:05:39.92,Default,,0000,0000,0000,,Um, well...
+Dialogue: 0,0:05:39.92,0:05:42.51,Default,,0000,0000,0000,,Come on, we can talk later.
+Dialogue: 0,0:05:42.51,0:05:45.51,Default,,0000,0000,0000,,For now let's go to my house!
+Dialogue: 0,0:05:45.51,0:05:47.13,Default,,0000,0000,0000,,Sure, sure.
+Dialogue: 0,0:05:48.26,0:05:52.22,Default,,0000,0000,0000,,It's been so long since the last time\NI visited a friend's house...
+Dialogue: 0,0:05:52.22,0:05:53.72,Default,,0000,0000,0000,,I'm a bit tense.
+Dialogue: 0,0:05:57.27,0:05:59.90,Default,,0000,0000,0000,,I see, so that's what happened.
+Dialogue: 0,0:05:59.90,0:06:02.57,Default,,0000,0000,0000,,Yeah, and that's why I was late...
+Dialogue: 0,0:06:02.57,0:06:06.07,Default,,0000,0000,0000,,Good job, Miki-{\i1}chan{\i0}!\NDon't worry about it, you helped someone.
+Dialogue: 0,0:06:06.07,0:06:10.70,Default,,0000,0000,0000,,Yeah, compared to Aya,\Nwho just overslept and came late.
+Dialogue: 0,0:06:13.08,0:06:16.83,Default,,0000,0000,0000,,I didn't know cats could be so stubborn,\Nnot responding to their owner.
+Dialogue: 0,0:06:16.83,0:06:19.38,Default,,0000,0000,0000,,Cats can be really timid.
+Dialogue: 0,0:06:19.38,0:06:21.17,Default,,0000,0000,0000,,Timid...
+Dialogue: 0,0:06:21.17,0:06:22.46,Default,,0000,0000,0000,,What's wrong, Miki?
+Dialogue: 0,0:06:22.46,0:06:24.96,Default,,0000,0000,0000,,Oh... it's nothing.
+Dialogue: 0,0:06:24.96,0:06:29.09,Default,,0000,0000,0000,,My cat won't let me touch her either!
+Dialogue: 0,0:06:29.09,0:06:30.14,Default,,0000,0000,0000,,Your cat?
+Dialogue: 0,0:06:30.14,0:06:31.14,Default,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:06:31.14,0:06:34.14,Default,,0000,0000,0000,,Anyway, I wonder where my sister is.
+Dialogue: 0,0:06:34.14,0:06:36.81,Default,,0000,0000,0000,,I want to play games with four players!
+Dialogue: 0,0:06:37.98,0:06:40.19,Default,,0000,0000,0000,,Oh, she's finally back!
+Dialogue: 0,0:06:43.07,0:06:44.15,Default,,0000,0000,0000,,A cat...?
+Dialogue: 0,0:06:44.15,0:06:48.28,Default,,0000,0000,0000,,That's our cat, Sakura. Sakura!
+Dialogue: 0,0:06:50.20,0:06:52.41,Default,,0000,0000,0000,,Always so cold.
+Dialogue: 0,0:06:52.41,0:06:54.70,Default,,0000,0000,0000,,Oh... so...
+Dialogue: 0,0:06:54.70,0:06:57.16,Default,,0000,0000,0000,,Hey, Aya, I'm home.
+Dialogue: 0,0:06:57.16,0:06:59.54,Default,,0000,0000,0000,,Hey! I brought friends.
+Dialogue: 0,0:06:59.54,0:07:01.75,Default,,0000,0000,0000,,Oh, aren't you...?
+Dialogue: 0,0:07:13.01,0:07:18.10,Default,,0000,0000,0000,,It's quite a miracle how\NMiki-{\i1}chan {\i0}met Hana, isn't it?
+Dialogue: 0,0:07:18.10,0:07:21.98,Default,,0000,0000,0000,,I was surprised. Thanks again for the help.
+Dialogue: 0,0:07:21.98,0:07:25.90,Default,,0000,0000,0000,,Let me reintroduce myself.\NI'm Hana Takayashiki, Aya's elder sister.
+Dialogue: 0,0:07:25.90,0:07:27.82,Default,,0000,0000,0000,,Nice to meet you.
+Dialogue: 0,0:07:27.82,0:07:32.57,Default,,0000,0000,0000,,I'm Miki Takekasa. Nice to meet you, too.
+Dialogue: 0,0:07:32.57,0:07:35.28,Default,,0000,0000,0000,,I'm so glad to see you again, Miki-{\i1}chan{\i0}.
+Dialogue: 0,0:07:35.28,0:07:37.16,Default,,0000,0000,0000,,Me, too...!
+Dialogue: 0,0:07:37.16,0:07:41.58,Default,,0000,0000,0000,,Is she really your sister? She's super pretty!
+Dialogue: 0,0:07:41.58,0:07:42.88,Default,,0000,0000,0000,,What does that mean...?
+Dialogue: 0,0:07:42.88,0:07:44.75,Default,,0000,0000,0000,,And you are...?
+Dialogue: 0,0:07:44.75,0:07:48.76,Default,,0000,0000,0000,,Nice to meet you.\NI'm Midori Ono, Aya-{\i1}san{\i0}'s classmate.
+Dialogue: 0,0:07:48.76,0:07:51.88,Default,,0000,0000,0000,,Thank you for inviting us\Nto your house today.
+Dialogue: 0,0:07:51.88,0:07:55.89,Default,,0000,0000,0000,,Oh, how polite.\NNice to meet you, too, Midori-{\i1}chan{\i0}.
+Dialogue: 0,0:07:55.89,0:07:58.06,Default,,0000,0000,0000,,Yes, thank you!
+Dialogue: 0,0:07:58.06,0:08:01.52,Default,,0000,0000,0000,,And this is my best friend...
+Dialogue: 0,0:08:01.52,0:08:03.40,Default,,0000,0000,0000,,I'm Maki! Nice to meet ya.
+Dialogue: 0,0:08:03.40,0:08:07.02,Default,,0000,0000,0000,,I thought, the more the merrier,\Nso I had her come over.
+Dialogue: 0,0:08:07.02,0:08:09.44,Default,,0000,0000,0000,,I-I see.
+Dialogue: 0,0:08:09.44,0:08:12.53,Default,,0000,0000,0000,,She has some interesting friends.
+Dialogue: 0,0:08:12.53,0:08:14.41,Default,,0000,0000,0000,,Yeah...
+Dialogue: 0,0:08:14.41,0:08:17.16,Default,,0000,0000,0000,,Oh, no...
+Dialogue: 0,0:08:17.16,0:08:19.62,Default,,0000,0000,0000,,She's not the type I'm comfortable around...
+Dialogue: 0,0:08:19.62,0:08:22.67,Default,,0000,0000,0000,,I'm Aya! Nice to meet you, Maki-{\i1}chan{\i0}!
+Dialogue: 0,0:08:22.67,0:08:26.38,Default,,0000,0000,0000,,So you're Hana's sister, huh?
+Dialogue: 0,0:08:26.38,0:08:30.30,Default,,0000,0000,0000,,I can tell. You're not scared of me one bit.
+Dialogue: 0,0:08:30.30,0:08:35.64,Default,,0000,0000,0000,,Hana helps me out with stuff all the time.\NLet me know if you need a hand!
+Dialogue: 0,0:08:35.64,0:08:36.60,Default,,0000,0000,0000,,Okay!
+Dialogue: 0,0:08:36.60,0:08:39.56,Default,,0000,0000,0000,,Um, where did you two meet...?
+Dialogue: 0,0:08:39.56,0:08:42.23,Default,,0000,0000,0000,,I met her at work!
+Dialogue: 0,0:08:42.23,0:08:46.48,Default,,0000,0000,0000,,There was a drunk customer\Nharassing me and she saved me.
+Dialogue: 0,0:08:46.48,0:08:49.03,Default,,0000,0000,0000,,It was super awesome!
+Dialogue: 0,0:08:49.03,0:08:54.24,Default,,0000,0000,0000,,You have to keep an eye on Hana.\NThere's always a creep trying to get near her!
+Dialogue: 0,0:08:54.24,0:08:56.87,Default,,0000,0000,0000,,They run away when I'm with Maki-{\i1}chan{\i0}.
+Dialogue: 0,0:08:56.87,0:08:58.66,Default,,0000,0000,0000,,That's right, I totally--
+Dialogue: 0,0:08:58.66,0:09:00.33,Default,,0000,0000,0000,,Hey, Hana!
+Dialogue: 0,0:09:01.50,0:09:03.00,Default,,0000,0000,0000,,Jeez...
+Dialogue: 0,0:09:06.00,0:09:08.88,Default,,0000,0000,0000,,I guess she could be a nice person after all...?
+Dialogue: 0,0:09:10.17,0:09:12.67,Default,,0000,0000,0000,,I wonder if Sakura will come out.
+Dialogue: 0,0:09:12.67,0:09:15.38,Default,,0000,0000,0000,,Come here, Sakura-{\i1}chan{\i0}!
+Dialogue: 0,0:09:15.38,0:09:18.05,Default,,0000,0000,0000,,Oh. Guess not.
+Dialogue: 0,0:09:18.05,0:09:22.48,Default,,0000,0000,0000,,It's not just you.\NShe won't even let me touch her.
+Dialogue: 0,0:09:22.48,0:09:25.44,Default,,0000,0000,0000,,She didn't have a problem with\NMiki though, and it was her first time.
+Dialogue: 0,0:09:25.44,0:09:27.90,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}, you're mean!
+Dialogue: 0,0:09:27.90,0:09:32.57,Default,,0000,0000,0000,,But seriously, she was on\NMiki-{\i1}chan{\i0}'s lap and purring.
+Dialogue: 0,0:09:32.57,0:09:35.70,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}, what kind of\Ntechnique did you pull off?!
+Dialogue: 0,0:09:35.70,0:09:37.70,Default,,0000,0000,0000,,Huh? Technique?
+Dialogue: 0,0:09:37.70,0:09:39.99,Default,,0000,0000,0000,,She's a cat master.
+Dialogue: 0,0:09:39.99,0:09:45.37,Default,,0000,0000,0000,,Hey, have I seen you before somewhere?
+Dialogue: 0,0:09:45.37,0:09:48.58,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}, was it?\NWhich middle school did you go to?
+Dialogue: 0,0:09:48.58,0:09:51.80,Default,,0000,0000,0000,,Um... Kamogawa-West.
+Dialogue: 0,0:09:51.80,0:09:55.68,Default,,0000,0000,0000,,Seriously?! Same as me!\NI'm from Kamo-West, too!
+Dialogue: 0,0:09:55.68,0:10:00.10,Default,,0000,0000,0000,,So you're a {\i1}kohai{\i0}, huh?\NThen I guess I must have seen you at school.
+Dialogue: 0,0:10:01.51,0:10:05.14,Default,,0000,0000,0000,,But they're still first-year\Nhigh school students.
+Dialogue: 0,0:10:05.14,0:10:07.27,Default,,0000,0000,0000,,You couldn't have gone\Nto school at the same time.
+Dialogue: 0,0:10:07.27,0:10:11.90,Default,,0000,0000,0000,,What? Hmm... then where...?
+Dialogue: 0,0:10:11.90,0:10:15.99,Default,,0000,0000,0000,,I know I've met her before somewhere...
+Dialogue: 0,0:10:15.99,0:10:19.16,Default,,0000,0000,0000,,A long time ago... somewhere...
+Dialogue: 0,0:10:19.16,0:10:20.70,Default,,0000,0000,0000,,Oh, well!
+Dialogue: 0,0:10:20.70,0:10:23.45,Default,,0000,0000,0000,,Anyway, wanna get on it?
+Dialogue: 0,0:10:23.45,0:10:25.96,Default,,0000,0000,0000,,Maki-{\i1}chan {\i0}is good at games, too.
+Dialogue: 0,0:10:25.96,0:10:28.42,Default,,0000,0000,0000,,That's right!\NI'm unbeatable at fighting games!
+Dialogue: 0,0:10:28.42,0:10:29.25,Default,,0000,0000,0000,,Fighting...?
+Dialogue: 0,0:10:29.25,0:10:30.67,Default,,0000,0000,0000,,Fighting video games!
+Dialogue: 0,0:10:30.67,0:10:34.63,Default,,0000,0000,0000,,No, Maki-{\i1}chan{\i0},\Nwe're playing board games today.
+Dialogue: 0,0:10:34.63,0:10:35.88,Default,,0000,0000,0000,,Board games...?
+Dialogue: 0,0:10:35.88,0:10:37.38,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}, you're up!
+Dialogue: 0,0:10:37.38,0:10:43.18,Default,,0000,0000,0000,,Yes, yes. To be exact, since there's\Nno board, it's not a "board game," but...
+Dialogue: 0,0:10:44.06,0:10:47.31,Default,,0000,0000,0000,,"Incan Gold: New Edition"\N"Race to gather the treasure in the ruins"\N{\i1}Incan Gold{\i0}? What's this?
+Dialogue: 0,0:10:47.31,0:10:49.27,Default,,0000,0000,0000,,"Incan Gold: New Edition"\N"Race to gather the treasure in the ruins"\NIt's a game from overseas.
+Dialogue: 0,0:10:49.27,0:10:53.65,Default,,0000,0000,0000,,Lately Aya's been raving on and on\Nabout how much fun board games are,
+Dialogue: 0,0:10:53.65,0:10:55.57,Default,,0000,0000,0000,,so I got interested.
+Dialogue: 0,0:10:55.57,0:10:59.07,Default,,0000,0000,0000,,This is a game...? Never seen this before.
+Dialogue: 0,0:10:59.07,0:11:03.24,Default,,0000,0000,0000,,You're behind the times, Maki-{\i1}chan{\i0}!\NThey make tons of them in Germany!
+Dialogue: 0,0:11:03.24,0:11:07.12,Default,,0000,0000,0000,,Really now, Aya-{\i1}chan{\i0}? Well then, can\Nyou describe what kind of game this is?
+Dialogue: 0,0:11:07.12,0:11:11.67,Default,,0000,0000,0000,,Well, this is... Tell her, Midori-{\i1}chan{\i0}!
+Dialogue: 0,0:11:11.67,0:11:12.96,Default,,0000,0000,0000,,Yes, yes.
+Dialogue: 0,0:11:13.96,0:11:19.68,Default,,0000,0000,0000,,In this game, {\i1}Incan Gold{\i0}, players\Nbecome explorers who explore a ruin.
+Dialogue: 0,0:11:19.68,0:11:23.76,Default,,0000,0000,0000,,The player to bring back\Nthe most jewels wins.
+Dialogue: 0,0:11:23.76,0:11:28.60,Default,,0000,0000,0000,,The rules are simple. First, flip\Nthe top card of the deck faceup.
+Dialogue: 0,0:11:28.60,0:11:30.85,Default,,0000,0000,0000,,If you get one of these treasure cards,
+Dialogue: 0,0:11:30.85,0:11:35.98,Default,,0000,0000,0000,,it means you found the\Nnumber of jewels on the card.
+Dialogue: 0,0:11:35.98,0:11:38.32,Default,,0000,0000,0000,,In this case, 11.
+Dialogue: 0,0:11:38.32,0:11:42.28,Default,,0000,0000,0000,,The jewels found are split\Nevenly amongst all of the players.
+Dialogue: 0,0:11:42.28,0:11:46.49,Default,,0000,0000,0000,,In this case, there are five\Nof us, so we each get two.
+Dialogue: 0,0:11:46.49,0:11:51.62,Default,,0000,0000,0000,,The remainder, one jewel,\Nis left on this card.
+Dialogue: 0,0:11:51.62,0:11:54.79,Default,,0000,0000,0000,,I see. So we collect these.
+Dialogue: 0,0:11:54.79,0:12:00.84,Default,,0000,0000,0000,,We continue on, flipping cards\Nand getting jewels, but...
+Dialogue: 0,0:12:02.18,0:12:03.18,Default,,0000,0000,0000,,Snakes?!
+Dialogue: 0,0:12:03.18,0:12:05.39,Default,,0000,0000,0000,,This is a hazard card.
+Dialogue: 0,0:12:05.39,0:12:11.31,Default,,0000,0000,0000,,Half of the 30-card deck, 15 cards,\Nare actually these hazard cards.
+Dialogue: 0,0:12:11.31,0:12:13.15,Default,,0000,0000,0000,,Half?!
+Dialogue: 0,0:12:13.15,0:12:14.81,Default,,0000,0000,0000,,And if you draw that card...?
+Dialogue: 0,0:12:14.81,0:12:19.49,Default,,0000,0000,0000,,The first card is a "premonition,"\Nso nothing happens. But...
+Dialogue: 0,0:12:19.49,0:12:24.70,Default,,0000,0000,0000,,...if a second copy of the same type\Nof hazard appears, the exploration fails.
+Dialogue: 0,0:12:24.70,0:12:28.83,Default,,0000,0000,0000,,The explorers must escape from the ruins.
+Dialogue: 0,0:12:28.83,0:12:34.75,Default,,0000,0000,0000,,When that happens, you lose all\Nof the treasure that you found.
+Dialogue: 0,0:12:34.75,0:12:35.84,Default,,0000,0000,0000,,What?!
+Dialogue: 0,0:12:35.84,0:12:36.92,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:12:36.92,0:12:38.30,Default,,0000,0000,0000,,Hm.
+Dialogue: 0,0:12:38.30,0:12:45.05,Default,,0000,0000,0000,,The types of hazards are snakes, spiders,\Nmummies, flame trap, and falling rocks.
+Dialogue: 0,0:12:45.05,0:12:49.77,Default,,0000,0000,0000,,There are three copies of these\Nfive types, totaling 15 cards.
+Dialogue: 0,0:12:49.77,0:12:54.35,Default,,0000,0000,0000,,In order to keep the jewels that you found,\Nyou must decide after every card
+Dialogue: 0,0:12:54.35,0:12:57.90,Default,,0000,0000,0000,,whether you want to continue on,\Nor go home early.
+Dialogue: 0,0:12:57.90,0:13:00.69,Default,,0000,0000,0000,,Decide? You mean, just say out loud?
+Dialogue: 0,0:13:00.69,0:13:04.28,Default,,0000,0000,0000,,No, you use this explorer token for that.
+Dialogue: 0,0:13:04.28,0:13:07.37,Default,,0000,0000,0000,,If you want to go home,\Nhold the token in your hand.
+Dialogue: 0,0:13:07.37,0:13:13.62,Default,,0000,0000,0000,,To keep going, keep your hand empty.\NThen, everyone reveals it at the same time.
+Dialogue: 0,0:13:14.42,0:13:16.04,Default,,0000,0000,0000,,{\an8}"Go home" "Move on"{\an}
+Dialogue: 0,0:13:16.29,0:13:19.42,Default,,0000,0000,0000,,I see. I get it, glasses girl!
+Dialogue: 0,0:13:19.42,0:13:25.09,Default,,0000,0000,0000,,You can take the risk for more treasure,\Nor get scared and run for your life...
+Dialogue: 0,0:13:25.09,0:13:26.97,Default,,0000,0000,0000,,In essence, this game is...
+Dialogue: 0,0:13:26.97,0:13:28.80,Default,,0000,0000,0000,,...a chicken race!
+Dialogue: 0,0:13:30.06,0:13:33.43,Default,,0000,0000,0000,,That's correct, this is a chicken race.
+Dialogue: 0,0:13:33.43,0:13:37.40,Default,,0000,0000,0000,,The further you go, the more dangerous it gets,
+Dialogue: 0,0:13:37.40,0:13:42.49,Default,,0000,0000,0000,,but with fewer explorers remaining,\Nyour share of the jewels increases.
+Dialogue: 0,0:13:42.49,0:13:45.40,Default,,0000,0000,0000,,When you decide to go back,\Nyou just have to be careful.
+Dialogue: 0,0:13:45.40,0:13:46.49,Default,,0000,0000,0000,,Hmm?
+Dialogue: 0,0:13:46.49,0:13:52.33,Default,,0000,0000,0000,,That's because the jewels you\Nfound aren't yours at that point.
+Dialogue: 0,0:13:52.33,0:13:53.70,Default,,0000,0000,0000,,What does that mean?
+Dialogue: 0,0:13:53.70,0:13:58.17,Default,,0000,0000,0000,,Only by going back do you\Nget proper ownership of the jewels,
+Dialogue: 0,0:13:58.17,0:14:02.09,Default,,0000,0000,0000,,allowing you to put them in\Nyour tent as your earnings.
+Dialogue: 0,0:14:02.09,0:14:07.05,Default,,0000,0000,0000,,I see. There's still a possibility\Nthat you'd lose the jewels you found.
+Dialogue: 0,0:14:07.05,0:14:13.77,Default,,0000,0000,0000,,Right. So in order to get points to win\Nthe game, you must go home or keep winning.
+Dialogue: 0,0:14:13.77,0:14:15.48,Default,,0000,0000,0000,,I see.
+Dialogue: 0,0:14:16.52,0:14:21.57,Default,,0000,0000,0000,,Also, when you go home, you get\Nto take the jewels you left on the cards.
+Dialogue: 0,0:14:21.57,0:14:24.07,Default,,0000,0000,0000,,Oh, the person who goes\Nhome gets to keep those!
+Dialogue: 0,0:14:24.07,0:14:31.20,Default,,0000,0000,0000,,One game consists of five rounds.\NThe person to gather the most points wins.
+Dialogue: 0,0:14:31.20,0:14:33.24,Default,,0000,0000,0000,,By the way, there are three types of jewels.
+Dialogue: 0,0:14:33.24,0:14:33.70,Default,,0000,0000,0000,,{\an8}"Gold - $10" "Obsidian - $5" "Turquoise - $1"{\an}
+Dialogue: 0,0:14:33.70,0:14:38.00,Default,,0000,0000,0000,,{\an8}"Gold - $10" "Obsidian - $5" "Turquoise - $1"\NBlue is turquoise, the cheapest one,\Nwhich is only worth one dollar.{\an}
+Dialogue: 0,0:14:38.00,0:14:41.96,Default,,0000,0000,0000,,{\an8}"Gold - $10" "Obsidian - $5" "Turquoise - $1"\NObsidian is worth five dollars\Nand gold is worth ten dollars.{\an}
+Dialogue: 0,0:14:41.96,0:14:44.71,Default,,0000,0000,0000,,Do you understand the rules?
+Dialogue: 0,0:14:44.71,0:14:46.59,Default,,0000,0000,0000,,Yes...
+Dialogue: 0,0:14:46.59,0:14:48.05,Default,,0000,0000,0000,,Mostly, I guess...
+Dialogue: 0,0:14:48.05,0:14:50.55,Default,,0000,0000,0000,,What? Are you unsure, Hana?
+Dialogue: 0,0:14:50.55,0:14:54.02,Default,,0000,0000,0000,,Well, Hana can pair up with Maki-{\i1}chan{\i0}.
+Dialogue: 0,0:14:54.02,0:14:57.81,Default,,0000,0000,0000,,Oh, is that allowed?\NMaki-{\i1}chan, {\i0}would that be okay?
+Dialogue: 0,0:14:57.81,0:15:00.94,Default,,0000,0000,0000,,Sure, why not? Anyway...
+Dialogue: 0,0:15:00.94,0:15:03.65,Default,,0000,0000,0000,,...a chicken race, eh?
+Dialogue: 0,0:15:03.65,0:15:06.32,Default,,0000,0000,0000,,Time to get that blood boiling again...
+Dialogue: 0,0:15:07.36,0:15:09.57,Default,,0000,0000,0000,,Um, what do you mean...?
+Dialogue: 0,0:15:16.41,0:15:20.92,Default,,0000,0000,0000,,Hmm... one more mummy or flame\Nand we'll be in trouble...
+Dialogue: 0,0:15:20.92,0:15:24.34,Default,,0000,0000,0000,,Moving on! Let's go!
+Dialogue: 0,0:15:24.34,0:15:26.38,Default,,0000,0000,0000,,So Miki's the only one who's going back.
+Dialogue: 0,0:15:26.38,0:15:28.76,Default,,0000,0000,0000,,What? Already?
+Dialogue: 0,0:15:28.76,0:15:30.84,Default,,0000,0000,0000,,Yes... sorry...
+Dialogue: 0,0:15:30.84,0:15:33.93,Default,,0000,0000,0000,,Don't get too greedy,\Nyou'll get another mummy.
+Dialogue: 0,0:15:33.93,0:15:36.85,Default,,0000,0000,0000,,Don't worry! Go, go, go!
+Dialogue: 0,0:15:36.85,0:15:40.85,Default,,0000,0000,0000,,So there's three of us left.\NFlipping the next card...
+Dialogue: 0,0:15:40.85,0:15:43.69,Default,,0000,0000,0000,,Yeah! Five dollar obsidian, here we go!
+Dialogue: 0,0:15:43.69,0:15:47.49,Default,,0000,0000,0000,,See? It's a lot harder to die than you'd think.
+Dialogue: 0,0:15:50.20,0:15:54.95,Default,,0000,0000,0000,,Hey, Miki-{\i1}chan{\i0}.\NYou used to be bullied a lot, right?
+Dialogue: 0,0:15:54.95,0:16:03.42,Default,,0000,0000,0000,,I can tell. Bullies have an instinct--they can\Nsense people who are weaker than them.
+Dialogue: 0,0:16:03.42,0:16:08.09,Default,,0000,0000,0000,,With that attitude of yours,\Nyou're practically asking to get bullied.
+Dialogue: 0,0:16:09.17,0:16:13.22,Default,,0000,0000,0000,,You're so irritating to look at!\NAlways scared of something!
+Dialogue: 0,0:16:13.22,0:16:16.43,Default,,0000,0000,0000,,I think... there was one girl in that group
+Dialogue: 0,0:16:16.43,0:16:19.73,Default,,0000,0000,0000,,I didn't know the name of\Nwho was older than the others...
+Dialogue: 0,0:16:20.77,0:16:22.69,Default,,0000,0000,0000,,Could it be...?!
+Dialogue: 0,0:16:22.69,0:16:23.77,Default,,0000,0000,0000,,Maki-{\i1}chan{\i0}!
+Dialogue: 0,0:16:24.81,0:16:28.11,Default,,0000,0000,0000,,I won't allow anyone to bully Miki-{\i1}chan{\i0}!
+Dialogue: 0,0:16:28.11,0:16:29.24,Default,,0000,0000,0000,,She's right!
+Dialogue: 0,0:16:30.24,0:16:33.07,Default,,0000,0000,0000,,I will protect Miki!
+Dialogue: 0,0:16:33.07,0:16:35.99,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}... Aya-{\i1}chan{\i0}...
+Dialogue: 0,0:16:35.99,0:16:38.70,Default,,0000,0000,0000,,Oh, what good friendships.
+Dialogue: 0,0:16:38.70,0:16:41.54,Default,,0000,0000,0000,,Let's see if you have\Nthe courage to match it!
+Dialogue: 0,0:16:41.54,0:16:43.67,Default,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:16:43.67,0:16:45.63,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:45.63,0:16:47.09,Default,,0000,0000,0000,,See ya!
+Dialogue: 0,0:16:47.09,0:16:52.09,Default,,0000,0000,0000,,Oh, so you're leaving, Maki-{\i1}chan{\i0}?\NYou're not as brave as we thought.
+Dialogue: 0,0:16:52.09,0:16:53.51,Default,,0000,0000,0000,,Right, Midori-{\i1}chan{\i0}?
+Dialogue: 0,0:16:53.51,0:16:58.76,Default,,0000,0000,0000,,Y-Yes. The two of us can split\Nall of the riches from here on!
+Dialogue: 0,0:16:58.76,0:17:00.85,Default,,0000,0000,0000,,Open!
+Dialogue: 0,0:17:00.85,0:17:04.15,Default,,0000,0000,0000,,No! The second mummy card!
+Dialogue: 0,0:17:05.27,0:17:09.03,Default,,0000,0000,0000,,Got you both! I guess we win this round!
+Dialogue: 0,0:17:09.03,0:17:10.90,Default,,0000,0000,0000,,That's great, Maki-{\i1}chan{\i0}!
+Dialogue: 0,0:17:10.90,0:17:15.36,Default,,0000,0000,0000,,It's experience! I've never\Nlost these types of game before!
+Dialogue: 0,0:17:16.41,0:17:20.87,Default,,0000,0000,0000,,Aya-{\i1}chan{\i0}... Midori-{\i1}chan{\i0}...\NHold it together...
+Dialogue: 0,0:17:20.87,0:17:23.21,Default,,0000,0000,0000,,I'll beat you next time!
+Dialogue: 0,0:17:30.34,0:17:32.88,Default,,0000,0000,0000,,All right! We're close to the finish line!
+Dialogue: 0,0:17:32.88,0:17:35.59,Default,,0000,0000,0000,,I'll finish far ahead of you all as number one!
+Dialogue: 0,0:17:37.30,0:17:40.06,Default,,0000,0000,0000,,I'll drop out here.
+Dialogue: 0,0:17:40.06,0:17:43.18,Default,,0000,0000,0000,,What?! Giant spiders?!
+Dialogue: 0,0:17:43.18,0:17:47.02,Default,,0000,0000,0000,,That's four types! Too many hazards!
+Dialogue: 0,0:17:47.02,0:17:50.15,Default,,0000,0000,0000,,No whining, make your call! Let's go!
+Dialogue: 0,0:17:51.57,0:17:53.82,Default,,0000,0000,0000,,Aya-{\i1}chan, {\i0}dropping out here, too, huh?
+Dialogue: 0,0:17:54.90,0:17:56.11,Default,,0000,0000,0000,,I can't do it!
+Dialogue: 0,0:17:56.11,0:17:58.57,Default,,0000,0000,0000,,So the only ones left are, me and...
+Dialogue: 0,0:17:58.57,0:18:00.83,Default,,0000,0000,0000,,M-Me...
+Dialogue: 0,0:18:00.83,0:18:03.83,Default,,0000,0000,0000,,Well, now, didn't expect you to be here.
+Dialogue: 0,0:18:03.83,0:18:05.33,Default,,0000,0000,0000,,Not going home yet?
+Dialogue: 0,0:18:05.33,0:18:07.08,Default,,0000,0000,0000,,That's... um...
+Dialogue: 0,0:18:07.08,0:18:11.75,Default,,0000,0000,0000,,I never thought I'd go head to head with you.
+Dialogue: 0,0:18:11.75,0:18:15.22,Default,,0000,0000,0000,,Head to head with her...
+Dialogue: 0,0:18:15.22,0:18:17.09,Default,,0000,0000,0000,,Miki...
+Dialogue: 0,0:18:17.09,0:18:20.05,Default,,0000,0000,0000,,Here we go. Open!
+Dialogue: 0,0:18:20.05,0:18:21.56,Default,,0000,0000,0000,,Falling rocks!
+Dialogue: 0,0:18:21.56,0:18:24.89,Default,,0000,0000,0000,,Now all five types of hazard cards are open!
+Dialogue: 0,0:18:24.89,0:18:27.44,Default,,0000,0000,0000,,From here on, any hazard card means death!
+Dialogue: 0,0:18:27.44,0:18:29.19,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}!
+Dialogue: 0,0:18:29.19,0:18:32.73,Default,,0000,0000,0000,,If you fail here, you'll finish dead last.
+Dialogue: 0,0:18:32.73,0:18:34.53,Default,,0000,0000,0000,,Now is a good time to pull out.
+Dialogue: 0,0:18:35.44,0:18:40.16,Default,,0000,0000,0000,,If you pull out now, you won't be able\Nto beat me, but you'd still be second place.
+Dialogue: 0,0:18:40.16,0:18:42.08,Default,,0000,0000,0000,,That's not bad, is it?
+Dialogue: 0,0:18:42.08,0:18:43.29,Default,,0000,0000,0000,,I know...
+Dialogue: 0,0:18:43.29,0:18:45.87,Default,,0000,0000,0000,,Besides, everyone knows I'm a coward.
+Dialogue: 0,0:18:45.87,0:18:49.13,Default,,0000,0000,0000,,Even if I left now, nobody\Nwould think less of me...
+Dialogue: 0,0:18:50.13,0:18:52.80,Default,,0000,0000,0000,,Huh...? Warmth...?
+Dialogue: 0,0:18:54.01,0:18:58.18,Default,,0000,0000,0000,,Sakura, have you come to cheer me up...?
+Dialogue: 0,0:18:59.51,0:19:01.05,Default,,0000,0000,0000,,Miki...
+Dialogue: 0,0:19:05.73,0:19:06.77,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}.
+Dialogue: 0,0:19:07.89,0:19:10.19,Default,,0000,0000,0000,,Are you ready? Here it comes.
+Dialogue: 0,0:19:13.23,0:19:15.69,Default,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:19:15.69,0:19:16.49,Default,,0000,0000,0000,,What?!
+Dialogue: 0,0:19:16.49,0:19:17.36,Default,,0000,0000,0000,,Miki!
+Dialogue: 0,0:19:17.36,0:19:18.74,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}?!
+Dialogue: 0,0:19:18.74,0:19:23.62,Default,,0000,0000,0000,,Huh, surprising. But it's totally crazy!
+Dialogue: 0,0:19:23.62,0:19:25.33,Default,,0000,0000,0000,,That's just suicide.
+Dialogue: 0,0:19:25.33,0:19:31.08,Default,,0000,0000,0000,,This is my courage...\Nthat I got from everyone's kindness...!
+Dialogue: 0,0:19:31.08,0:19:34.75,Default,,0000,0000,0000,,If any hazard card comes out, it's over...
+Dialogue: 0,0:19:34.75,0:19:38.05,Default,,0000,0000,0000,,Oh... it hurts to even watch...!
+Dialogue: 0,0:19:38.05,0:19:39.26,Default,,0000,0000,0000,,Miki-{\i1}chan{\i0}...
+Dialogue: 0,0:19:46.10,0:19:48.06,Default,,0000,0000,0000,,Jewels!
+Dialogue: 0,0:19:49.69,0:19:51.94,Default,,0000,0000,0000,,--Awesome, Miki-{\i1}chan{\i0}!\N--Great!
+Dialogue: 0,0:19:51.94,0:19:53.27,Default,,0000,0000,0000,,I did it!
+Dialogue: 0,0:19:53.27,0:19:56.61,Default,,0000,0000,0000,,Miki, that's 15 jewels for you alone!
+Dialogue: 0,0:19:57.61,0:19:58.82,Default,,0000,0000,0000,,Alone...
+Dialogue: 0,0:19:59.74,0:20:00.40,Default,,0000,0000,0000,,--You did it! You did it!
+Dialogue: 0,0:20:00.40,0:20:01.82,Default,,0000,0000,0000,,--No...\N--You did it! You did it!
+Dialogue: 0,0:20:01.82,0:20:05.41,Default,,0000,0000,0000,,--No.\N--Miki! You're awesome!
+Dialogue: 0,0:20:05.41,0:20:10.46,Default,,0000,0000,0000,,I was able to move ahead\Nbecause I wasn't alone.
+Dialogue: 0,0:20:10.46,0:20:13.79,Default,,0000,0000,0000,,Wow! Huge upset!
+Dialogue: 0,0:20:13.79,0:20:17.88,Default,,0000,0000,0000,,Who would've imagined, me,\NKyoko Maki, losing in a game of courage?!
+Dialogue: 0,0:20:17.88,0:20:22.01,Default,,0000,0000,0000,,Hey, you got me. I'm sorry\Nfor saying those things earlier.
+Dialogue: 0,0:20:22.01,0:20:22.84,Default,,0000,0000,0000,,Forgive me!
+Dialogue: 0,0:20:22.84,0:20:26.72,Default,,0000,0000,0000,,Oh, no, please, don't do that...
+Dialogue: 0,0:20:26.72,0:20:31.10,Default,,0000,0000,0000,,Kyoko...? Is your first\Nname Kyoko, Maki-{\i1}san{\i0}?
+Dialogue: 0,0:20:31.10,0:20:32.90,Default,,0000,0000,0000,,Yeah, Maki is my last name.
+Dialogue: 0,0:20:32.90,0:20:37.02,Default,,0000,0000,0000,,But call me Maki-{\i1}chan{\i0}!\NI don't like my first name, Kyoko.
+Dialogue: 0,0:20:37.02,0:20:39.61,Default,,0000,0000,0000,,Why? It's such a nice name!
+Dialogue: 0,0:20:39.61,0:20:42.20,Default,,0000,0000,0000,,Maki... Kyoko...
+Dialogue: 0,0:20:42.20,0:20:45.07,Default,,0000,0000,0000,,Kyoko... Kyoko...
+Dialogue: 0,0:20:46.37,0:20:47.54,Default,,0000,0000,0000,,Kyoko!
+Dialogue: 0,0:20:47.54,0:20:49.50,Default,,0000,0000,0000,,"Ebisu Shrine"
+Dialogue: 0,0:20:49.79,0:20:52.54,Default,,0000,0000,0000,,Give it back! Please...
+Dialogue: 0,0:20:52.54,0:20:53.50,Default,,0000,0000,0000,,Here it goes!
+Dialogue: 0,0:20:53.50,0:20:54.29,Default,,0000,0000,0000,,--Hey, hey!
+Dialogue: 0,0:20:54.29,0:20:55.08,Default,,0000,0000,0000,,--Over here!\N--Hey, hey!
+Dialogue: 0,0:20:55.08,0:20:56.50,Default,,0000,0000,0000,,--Over here!
+Dialogue: 0,0:20:56.50,0:20:57.50,Default,,0000,0000,0000,,Huh...?
+Dialogue: 0,0:20:57.50,0:21:00.13,Default,,0000,0000,0000,,What... What are you doing?! Oh...
+Dialogue: 0,0:21:01.30,0:21:06.18,Default,,0000,0000,0000,,You're in middle school now,\Nbut still picking on little girls?
+Dialogue: 0,0:21:06.18,0:21:07.93,Default,,0000,0000,0000,,That's shameful.
+Dialogue: 0,0:21:07.93,0:21:09.47,Default,,0000,0000,0000,,K-Kyoko!
+Dialogue: 0,0:21:09.47,0:21:11.39,Default,,0000,0000,0000,,It's Mad Dog Kyoko!
+Dialogue: 0,0:21:11.39,0:21:14.31,Default,,0000,0000,0000,,Get out of my face, losers!
+Dialogue: 0,0:21:24.61,0:21:27.87,Default,,0000,0000,0000,,Mad Dog Kyoko...
+Dialogue: 0,0:21:27.87,0:21:31.62,Default,,0000,0000,0000,,Wait, Miki-{\i1}chan{\i0}, how do\Nyou know my old nickname?!
+Dialogue: 0,0:21:36.67,0:21:39.92,Default,,0000,0000,0000,,Did we meet somewhere...?
+Dialogue: 0,0:21:41.96,0:21:43.72,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:21:43.72,0:21:44.38,Default,,0000,0000,0000,,--Where, though? I don't remember at all...
+Dialogue: 0,0:21:44.38,0:21:47.43,Default,,0000,0000,0000,,--Painful memories are like caves.\NIt's dark and scary and I couldn't get near it.\N--Where, though? I don't remember at all...
+Dialogue: 0,0:21:47.43,0:21:51.68,Default,,0000,0000,0000,,--Painful memories are like caves.\NIt's dark and scary and I couldn't get near it.\N--Hey, Maki-{\i1}chan{\i0}, how did you\Nget to be called Mad Dog?
+Dialogue: 0,0:21:51.68,0:21:54.85,Default,,0000,0000,0000,,But if I find the courage to push forward,
+Dialogue: 0,0:21:54.85,0:21:59.15,Default,,0000,0000,0000,,sometimes, I can find precious\Nmemories, like jewels in my past.
+Dialogue: 0,0:23:30.03,0:23:30.82,Default,,0000,0000,0000,,{\an8}"Midori's Dream" {\an}
+Dialogue: 0,0:23:30.82,0:23:33.20,Default,,0000,0000,0000,,{\an8}"Midori's Dream"\NFacing off against the student\Ncouncil vice-chair in a game.{\an}
+Dialogue: 0,0:23:33.20,0:23:36.83,Default,,0000,0000,0000,,{\an8}"Midori's Dream"\NIf you lose, you have to give up on me.{\an}
+Dialogue: 0,0:23:36.83,0:23:40.00,Default,,0000,0000,0000,,{\an8}"Midori's Dream"\NI have a dream I want to fulfill.{\an}
+
+ 
